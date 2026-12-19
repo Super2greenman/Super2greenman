@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="240" viewBox="0 0 1120 240" role="img" aria-labelledby="title">
+<title id="title">Super2greenman · Python / Data / AI</title>
+<defs>
+  <linearGradient id="sky" x1="0" y1="0" x2="0.18" y2="1">
+    <stop stop-color="#82d9c7"/><stop offset=".65" stop-color="#f8efc9"/><stop offset="1" stop-color="#ffdb9b"/>
+  </linearGradient>
+  <linearGradient id="shade">
+    <stop stop-color="#092d32"/><stop offset=".34" stop-color="#0c3839"/><stop offset=".62" stop-color="#0e4947" stop-opacity="0"/>
+  </linearGradient>
+  <linearGradient id="water" x2="0" y2="1"><stop stop-color="#ffedbb"/><stop offset="1" stop-color="#59b5a3"/></linearGradient>
+  <clipPath id="round"><rect width="1120" height="240" rx="18"/></clipPath>
+  <path id="pine" d="M0 0l-6 16 3-1-6 12 5-2-8 15 10-3v7h4v-7l10 3-8-15 5 2-6-12 3 1z"/>
+</defs>
+<g clip-path="url(#round)">
+  <rect width="1120" height="240" fill="url(#sky)"/>
+  <circle cx="878" cy="87" r="57" fill="#ffba6c"/>
+  <circle cx="878" cy="87" r="66" fill="none" stroke="#fffad9" opacity=".75"/>
+  <path d="M670 54h83m-37-8h54m-2 36h81m-52 6h29m115-37h90m-49-8h65" fill="none" stroke="#fff9dd" stroke-width="3" stroke-linecap="round" opacity=".8"/>
+  <path fill="#88c7ae" d="M360 53L557 93 700 60 741 83 755 78 828 122 906 90 931 101 1010 67 1120 86V182H360Z"/>
+  <path fill="#4a9e8b" d="M0 0H510L594 32 616 30 700 92 729 98 761 118 808 126 856 147 956 103 989 110 1093 52 1120 49V184H0Z"/>
+  <path fill="#267a6b" d="M0 0H514Q550 50 585 67T672 110L720 121 814 163 1092 115 1120 99V186H0Z"/>
+  <path fill="url(#water)" d="M0 161H1120V240H0Z"/>
+  <path fill="none" stroke="#fff4c7" stroke-linecap="round" stroke-width="3" d="M806 174h84m-38 9h60m-78 9h44m-16 8h34m-51 11h22m-111-20h40m-83 17h63m165-28h19"/>
+  <path fill="#155750" d="M0 0H410Q544 65 615 113T753 165L792 176H0Z"/>
+  <path fill="#176457" d="M879 166Q920 155 944 138T994 122L1120 55V171H954Z"/>
+  <g fill="#0b423f">
+    <path d="M966 132V79H987V132Z"/>
+    <path d="M976 50l2 17q9 10 17 7l-6 7h-25l-7-7q10 3 18-7zM965 85q-4 4-12 3l8 6h31l8-6q-8 1-12-3zM965 98q-5 4-14 3l8 7h35l8-7q-10 1-14-3zM965 112q-6 4-17 3l10 7h37l9-7q-10 1-16-3z"/>
+    <path stroke="#ffd895" stroke-width="3" d="M972 82v4m8-4v4m-8 9v4m8-4v4m-8 10v4m8-4v4"/>
+    <use href="#pine" transform="translate(952 109) scale(.7)"/><use href="#pine" transform="translate(1006 93) scale(.9)"/>
+    <path d="M921 170Q962 119 1000 121T1120 76V178Z"/>
+  </g>
+  <path d="M745 45q7-3 12 3 4-9 13-9m11 20q4-2 8 2 3-6 9-6m120-26q6-2 9 2 4-6 9-5" fill="none" stroke="#18615c" stroke-width="2" stroke-linecap="round"/>
+  <g fill="#092f32">
+    <use href="#pine" transform="translate(1030 115) scale(1.25)"/><use href="#pine" transform="translate(1069 92) scale(1.9)"/><use href="#pine" transform="translate(1100 56) scale(2.8)"/>
+    <path d="M898 240Q947 208 991 185T1120 135V240Z"/>
+    <path d="M0 0H327Q502 108 630 160T791 240H0Z"/>
+    <use href="#pine" transform="translate(635 122) scale(1.5)"/><use href="#pine" transform="translate(667 152) scale(1.2)"/><use href="#pine" transform="translate(688 168) scale(.9)"/>
+    <path d="M805 199q12 3 37 0l-7 5h-24zM819 198q3-11 8-5l3 6z"/><circle cx="824" cy="189" r="2.4"/>
+  </g>
+  <rect width="1120" height="240" fill="url(#shade)"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="53" y="122" font-size="64" font-weight="700" letter-spacing="-2" fill="#f2fff5">Super<tspan fill="#85e7ad">2</tspan>greenman</text>
+    <text x="57" y="171" font-size="21" font-weight="bold" letter-spacing="4" fill="#8de8bb">PYTHON  /  DATA  /  AI</text>
+  </g>
+</g>
+</svg>
